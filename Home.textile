@@ -9,6 +9,6 @@ The mission is to develop a Python class to design a data pipeline from the Dyna
 * The CRM data is in JSON format , parse it into a structured and cleaned data with help of Python Pandas.
 * With the SQL Alchemy we can import/export the cleaned data  into RDBMS (SQL Server).
 
-![P1](https://user-images.githubusercontent.com/50442839/89716021-26645a00-d9aa-11ea-9728-a7e756502a6f.png)
+
 
 
